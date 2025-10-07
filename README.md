@@ -34,7 +34,7 @@ through an HTTP-streamable transport layer.
 ## 📦 Clone the Project
 
 ```bash
-git clone https://github.com/your-username/mcp-client.git
+git clone https://github.com/iivvakii/McpClient.git
 cd mcp-client
 ```
 
